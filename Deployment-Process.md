@@ -1,5 +1,5 @@
 ## Deploying to "Develop"
-By default, all pull requests and commits will merged with the `develop` branch. This is my "dev" version of the site, and merging new code with this branch will automatically kick off a deployment to AWS.
+By default, all pull requests and commits will merge with the `develop` branch. This is my "dev" version of the site, and merging new code with this branch will automatically kick off a deployment to AWS.
 
 You can visit the dev version of the site by going to [this link](https://develop.dydczea5xfsqm.amplifyapp.com/).
 
